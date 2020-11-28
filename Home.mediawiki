@@ -1,0 +1,9 @@
+* [[Introduction]]
+
+
+== Support / more resources ==
+
+* On Lua:
+** [http://www.lua.org/lua-l.html Lua mailing list] - for questions about the Lua language itself or specific Lua modules (most module authors hang out there!)
+** [http://www.lua.org/docs.html Lua documentation] - documentation on the Lua language, including the reference manual
+** [https://luaforum.com Lua Forum] - a beginner friendly Lua community
